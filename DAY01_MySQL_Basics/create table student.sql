@@ -1,3 +1,14 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : Course table Creation
+Purpose      : Creates a table named student
+Author       : Emil Mary Thomas
+Date         : 02-12-2026
+--------------------------------------------------
+*/
+
 USE college_db;
 CREATE TABLE student
 (

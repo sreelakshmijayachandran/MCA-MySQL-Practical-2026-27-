@@ -1,4 +1,14 @@
-USE college_db;
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : Course table Creation
+Purpose      : Creates a table named department
+Author       : Emil Mary Thomas
+Date         : 02-12-2026
+--------------------------------------------------
+*/
+
 CREATE TABLE department
 (
     department_id INT PRIMARY KEY AUTO_INCREMENT,
